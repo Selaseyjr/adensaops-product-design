@@ -24,4 +24,4 @@ Designed in Figma. Clickable from sign-in to receipt. Sample data.
 
 </div>
 
-<div align="center"><sub>Design artefacts only. The demo code lives in <a href="https://github.com/Selaseyjr/adensa-ops">adensa-ops</a>.<br><a href="https://selasey-gbeddy.vercel.app">Portfolio</a> · <a href="https://www.figma.com/@selaseyjr">Figma</a></sub></div>
+<div align="center"><sub>Design artefacts only.<br><a href="https://selasey-gbeddy.vercel.app">Portfolio</a> · <a href="https://www.figma.com/@selaseyjr">Figma</a></sub></div>
